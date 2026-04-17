@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SQL Operations</title>
+</head>
+
+<body>
+  <div>
+    <h1>SQL Operations</h1>
+
+
+    <h2>Ability</h2>
+
+    <section>
+      <h3>Registrar Habilidad (POST)</h3>
+
+      <label>Nombre:</label><br>
+      <input type="text" id="skill"><br><br>
+
+      <button id="postBtn">Enviar</button>
+      <p id="postSqlResult"></p>
+    </section>
+
+    <section>
+      <h3>Get All Ability</h3>
+      <button id="getAllBtn">Get All</button>
+      <ul id="getAllResult"></ul>
+    </section>
+
+    <section>
+      <h3>Get Ability by ID</h3>
+      <input type="text" id="id"><br><br>
+      <button id="getOneBtn">Buscar</button>
+      <ul id="getOneResult"></ul>
+    </section>
+
+    <hr>
+
+  
+    <h2>Offer</h2>
+
+    <section>
+      <h3>Registrar Oferta</h3>
+
+      <label>Título:</label><br>
+      <input type="text" id="jobName"><br><br>
+
+      <label>Descripción:</label><br>
+      <input type="text" id="jobOffer"><br><br>
+
+      <button id="postJobBtn">Enviar</button>
+      <p id="postJobResult"></p>
+    </section>
+
+    <section>
+      <h3>Get All Offers</h3>
+      <button id="getAllJobBtn">Get All</button>
+      <ul id="getAllJobResult"></ul>
+    </section>
+
+    <section>
+      <h3>Get Offer by ID</h3>
+      <input type="text" id="jobId"><br><br>
+      <button id="getOneJobBtn">Buscar</button>
+      <ul id="getOneJobResult"></ul>
+    </section>
+
+    <hr>
+
+
+    <h2>Postulación</h2>
+
+    <section>
+      <h3>Postular a Oferta</h3>
+
+      <label>ID Candidato:</label><br>
+      <input type="text" id="candidateId"><br><br>
+
+      <label>ID Oferta:</label><br>
+      <input type="text" id="offerId"><br><br>
+
+      <button id="applyBtn">Postular</button>
+
+      <p id="applyResult"></p>
+    </section>
+
+  </div>
+
+  <script src="./js/sql.js"></script>
+</body>
+
+</html>
